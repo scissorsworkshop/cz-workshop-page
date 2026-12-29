@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0c0c0c;
+  --color-paper: #f5f2eb;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --tracking-brand: 0.28em;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+}
